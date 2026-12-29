@@ -47,7 +47,7 @@ h2{font:3rem/1.2 Damion,cursive;padding:.1rem 1.1rem}
 li b{font:italic 1.65rem/1.25 "IM Fell English",serif}
 .home{font:2rem Damion,cursive}
 nav{gap:clamp(.6rem,4vw,2rem);flex-wrap:nowrap}
-nav a,nav a:nth-child(n){flex:0 1 13rem;padding:0;background:none;box-shadow:none;border-radius:50%;line-height:0;transition:rotate .25s,scale .25s}
+nav a,nav a:nth-child(n){flex:0 1 9rem;padding:0;background:none;box-shadow:none;border-radius:50%;line-height:0;transition:rotate .25s,scale .25s}
 nav img{width:100%;height:auto;border-radius:50%;filter:drop-shadow(3px 5px 2px #0005)}
 nav a:hover,nav a:focus-visible{rotate:8deg;scale:1.07;outline:3px dashed var(--ink);outline-offset:4px}
 nav a[aria-current]{rotate:0deg;outline:3px dashed var(--ink);outline-offset:4px}
@@ -59,3 +59,6 @@ h1 i:nth-child(2n){font-family:Shrikhand,serif}
 h1 i:nth-child(3n){font-family:"Rubik Dirt",sans-serif}
 h1 i:nth-child(4n){font-family:"Abril Fatface",serif}
 h1 i:nth-child(4n):nth-child(2n){font-family:Shrikhand,serif}
+
+/* blue paper */
+header::before,footer::before{background-color:#a9c1ee}
