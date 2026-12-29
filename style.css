@@ -14,7 +14,7 @@ header::before,section::before,footer::before{content:"";position:absolute;inset
 #read::before{background-color:#f0b7c2}
 #listen::before{background-color:#b9cbe8}
 #radio::before{background-color:#f3d481}
-#watch::before{background-color:#c3d4ae}
+#watch::before{background-color:#E0C879}
 section::after{content:"";position:absolute;top:-.8rem;left:40%;width:7rem;height:1.8rem;background:#fff8c8b0;rotate:-4deg}
 h1{margin:0;font-size:clamp(2.7rem,11vw,6.2rem);line-height:1.35}
 h1 .w{display:block;white-space:nowrap}
