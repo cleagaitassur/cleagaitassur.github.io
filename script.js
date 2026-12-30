@@ -1,8 +1,8 @@
 // Each menu scrap plays a recorded piano note
 const notes = {
-  'read.html': new Audio('chord 1.m4a'),
-  'listen.html': new Audio('chord 2.m4a'),
-  'watch.html': new Audio('chord 3.m4a')
+  'read.html': new Audio('Chord 1.m4a'),
+  'listen.html': new Audio('Chord 2.m4a'),
+  'watch.html': new Audio('Chord 3.m4a')
 };
 
 document.querySelectorAll('nav a').forEach(a => a.addEventListener('click', e => {
